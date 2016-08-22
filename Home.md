@@ -1,6 +1,6 @@
 Welcome to the test wiki!
 
- <frame src="banner.html" width="468" height="60" align="left">
+ <frame src="banner.html" >
     Ваш браузер не поддерживает плавающие фреймы!
  </frame>
 

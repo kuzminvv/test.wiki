@@ -1,0 +1,8 @@
+Welcome to the test wiki!
+
+{{#widget:Iframe
+|url=ссылка на объект
+|width=410
+|height=342
+|border=0
+}}

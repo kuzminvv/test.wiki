@@ -4,7 +4,7 @@ Welcome to the test wiki!
     Ваш браузер не поддерживает плавающие фреймы!
  </frame>
 
-<a href="https://docs.google.com/document/d/1JtGHJN4dcL1UAZJC9UBfIGm4_tQLPzdLi_Bo5PBcHH4" target="_blank"><img src="http://img.youtube.com/vi/YOUTUBE_VIDEO_ID_HERE/0.jpg" 
+<a href="https://docs.google.com/document/d/1JtGHJN4dcL1UAZJC9UBfIGm4_tQLPzdLi_Bo5PBcHH4" target="_blank"><img src="https://docs.google.com/document/d/1JtGHJN4dcL1UAZJC9UBfIGm4_tQLPzdLi_Bo5PBcHH4" 
 alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a>
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=YOUTUBE_VIDEO_ID_HERE

@@ -4,5 +4,5 @@ Welcome to the test wiki!
 |url=www.ya.ru
 |width=410
 |height=342
-|border=0
+|border=2
 }}

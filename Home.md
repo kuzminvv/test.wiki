@@ -1,8 +1,9 @@
 Welcome to the test wiki!
 
-{{#widget:Iframe
-|url=www.ya.ru
-|width=410
-|height=342
-|border=2
-}}
+<dl>
+  <dt>Definition list</dt>
+  <dd>Is something people use sometimes.</dd>
+
+  <dt>Markdown in HTML</dt>
+  <dd>Does *not* work **very** well. Use HTML <em>tags</em>.</dd>
+</dl>
